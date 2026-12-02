@@ -1,0 +1,192 @@
+{
+  "dataset_version": "phase2_final_frozen",
+  "tle_file": "selected_satellites - Revised.tle",
+  "catalog_csv": "satellite_catalog.csv",
+  "prediction_start_utc": "2026-12-02 11:00:00 UTC",
+  "prediction_end_utc": "2026-12-09 11:00:00 UTC",
+  "prediction_window_days": 7,
+  "total_valid_satellites": 20,
+  "max_tle_age_days": 1.4213,
+  "satellites": [
+    {
+      "norad_id": 25544,
+      "name": "ISS (ZARYA)",
+      "orbit_regime": "VLEO",
+      "epoch_utc": "2026-12-01 21:49:48 UTC",
+      "tle_age_days": 0.5487,
+      "source_url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=stations&FORMAT=tle",
+      "downloaded_utc": "2026-12-02 04:44:00 UTC"
+    },
+    {
+      "norad_id": 48274,
+      "name": "CSS (TIANHE)",
+      "orbit_regime": "VLEO",
+      "epoch_utc": "2026-12-01 04:58:27 UTC",
+      "tle_age_days": 1.2511,
+      "source_url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=stations&FORMAT=tle",
+      "downloaded_utc": "2026-12-02 04:44:00 UTC"
+    },
+    {
+      "norad_id": 41914,
+      "name": "JILIN-1 03",
+      "orbit_regime": "VLEO",
+      "epoch_utc": "2026-12-01 22:33:09 UTC",
+      "tle_age_days": 0.5186,
+      "source_url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=satnogs&FORMAT=tle",
+      "downloaded_utc": "2026-12-02 04:47:00 UTC"
+    },
+    {
+      "norad_id": 43798,
+      "name": "ASTROCAST 0.1",
+      "orbit_regime": "VLEO",
+      "epoch_utc": "2026-12-01 16:00:09 UTC",
+      "tle_age_days": 0.7916,
+      "source_url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=satnogs&FORMAT=tle",
+      "downloaded_utc": "2026-12-02 04:48:00 UTC"
+    },
+    {
+      "norad_id": 44538,
+      "name": "ZHUHAI-1 03D",
+      "orbit_regime": "VLEO",
+      "epoch_utc": "2026-12-01 22:07:17 UTC",
+      "tle_age_days": 0.5366,
+      "source_url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=satnogs&FORMAT=tle",
+      "downloaded_utc": "2026-12-02 04:48:00 UTC"
+    },
+    {
+      "norad_id": 41335,
+      "name": "SENTINEL-3A",
+      "orbit_regime": "LEO",
+      "epoch_utc": "2026-12-01 21:31:45 UTC",
+      "tle_age_days": 0.5613,
+      "source_url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=resource&FORMAT=tle",
+      "downloaded_utc": "2026-12-02 04:55:00 UTC"
+    },
+    {
+      "norad_id": 43013,
+      "name": "NOAA 20 (JPSS-1)",
+      "orbit_regime": "LEO",
+      "epoch_utc": "2026-12-01 21:33:20 UTC",
+      "tle_age_days": 0.5602,
+      "source_url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=satnogs&FORMAT=tle",
+      "downloaded_utc": "2026-12-02 04:50:00 UTC"
+    },
+    {
+      "norad_id": 25994,
+      "name": "TERRA",
+      "orbit_regime": "LEO",
+      "epoch_utc": "2026-12-01 22:36:23 UTC",
+      "tle_age_days": 0.5164,
+      "source_url": "https://celestrak.org/NORAD/elements/gp.php?CATNR=25994&FORMAT=2LE",
+      "downloaded_utc": "2026-12-02 05:02:00 UTC"
+    },
+    {
+      "norad_id": 31598,
+      "name": "COSMO-SKYMED 1",
+      "orbit_regime": "LEO",
+      "epoch_utc": "2026-12-01 22:14:41 UTC",
+      "tle_age_days": 0.5315,
+      "source_url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=resource&FORMAT=tle",
+      "downloaded_utc": "2026-12-02 04:55:00 UTC"
+    },
+    {
+      "norad_id": 26958,
+      "name": "PROBA-1",
+      "orbit_regime": "LEO",
+      "epoch_utc": "2026-12-01 23:17:15 UTC",
+      "tle_age_days": 0.488,
+      "source_url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=satnogs&FORMAT=tle",
+      "downloaded_utc": "2026-12-02 04:51:00 UTC"
+    },
+    {
+      "norad_id": 26407,
+      "name": "GPS BIIR-5  (PRN 22)",
+      "orbit_regime": "MEO",
+      "epoch_utc": "2026-12-01 14:00:23 UTC",
+      "tle_age_days": 0.8747,
+      "source_url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=gps-ops&FORMAT=tle",
+      "downloaded_utc": "2026-12-02 05:04:00 UTC"
+    },
+    {
+      "norad_id": 28190,
+      "name": "GPS BIIR-11 (PRN 19)",
+      "orbit_regime": "MEO",
+      "epoch_utc": "2026-12-01 00:53:17 UTC",
+      "tle_age_days": 1.4213,
+      "source_url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=gps-ops&FORMAT=tle",
+      "downloaded_utc": "2026-12-02 05:04:00 UTC"
+    },
+    {
+      "norad_id": 32393,
+      "name": "COSMOS 2434 (721)",
+      "orbit_regime": "MEO",
+      "epoch_utc": "2026-12-01 06:28:55 UTC",
+      "tle_age_days": 1.1882,
+      "source_url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=glo-ops&FORMAT=tle",
+      "downloaded_utc": "2026-12-02 05:06:00 UTC"
+    },
+    {
+      "norad_id": 52984,
+      "name": "COSMOS 2557 (706K)",
+      "orbit_regime": "MEO",
+      "epoch_utc": "2026-12-01 15:13:57 UTC",
+      "tle_age_days": 0.8236,
+      "source_url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=glo-ops&FORMAT=tle",
+      "downloaded_utc": "2026-12-02 05:06:00 UTC"
+    },
+    {
+      "norad_id": 44793,
+      "name": "BEIDOU-3 M22 (C31)",
+      "orbit_regime": "MEO",
+      "epoch_utc": "2026-12-01 14:44:32 UTC",
+      "tle_age_days": 0.8441,
+      "source_url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=beidou&FORMAT=tle",
+      "downloaded_utc": "2026-12-02 05:07:00 UTC"
+    },
+    {
+      "norad_id": 41836,
+      "name": "HIMAWARI-9",
+      "orbit_regime": "GEO",
+      "epoch_utc": "2026-12-01 13:41:29 UTC",
+      "tle_age_days": 0.8879,
+      "source_url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=geo&FORMAT=tle",
+      "downloaded_utc": "2026-12-02 05:08:00 UTC"
+    },
+    {
+      "norad_id": 42695,
+      "name": "GSAT-9",
+      "orbit_regime": "GEO",
+      "epoch_utc": "2026-12-01 23:07:46 UTC",
+      "tle_age_days": 0.4946,
+      "source_url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=geo&FORMAT=tle",
+      "downloaded_utc": "2026-12-02 05:08:00 UTC"
+    },
+    {
+      "norad_id": 45985,
+      "name": "EXPRESS 103",
+      "orbit_regime": "GEO",
+      "epoch_utc": "2026-12-01 22:09:16 UTC",
+      "tle_age_days": 0.5352,
+      "source_url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=geo&FORMAT=tle",
+      "downloaded_utc": "2026-12-02 05:08:00 UTC"
+    },
+    {
+      "norad_id": 42942,
+      "name": "ASIASAT 9",
+      "orbit_regime": "GEO",
+      "epoch_utc": "2026-12-01 20:33:55 UTC",
+      "tle_age_days": 0.6014,
+      "source_url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=geo&FORMAT=tle",
+      "downloaded_utc": "2026-12-02 05:08:00 UTC"
+    },
+    {
+      "norad_id": 41552,
+      "name": "THAICOM 8",
+      "orbit_regime": "GEO",
+      "epoch_utc": "2026-12-01 11:48:31 UTC",
+      "tle_age_days": 0.9663,
+      "source_url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=geo&FORMAT=tle",
+      "downloaded_utc": "2026-12-02 05:09:00 UTC"
+    }
+  ]
+}

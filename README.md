@@ -7,7 +7,7 @@ Acquire, validate, and classify current Two-Line Element (TLE) orbital data for 
 ## 2. Data Sources & Provenance
 - **Primary TLE Source:** CelesTrak GP Data API (`https://celestrak.org/NORAD/elements/gp.php?GROUP=active&FORMAT=tle` or individual `CATNR` queries).
 - **Validation Reference:** SatNOGS DB & Network (`https://db.satnogs.org/` and `https://network.satnogs.org/api/observations/`).
-- **Acquisition Timestamp:** `2026-11-28 09:30:00 UTC` *(update if re-downloaded)*.
+- **Acquisition Timestamp:** `2026-12-02 11:00:00 UTC` *(update if re-downloaded)*.
 
 ## 3. Data Acquisition & Processing Pipeline
 1. **Raw Data Acquisition:** Download 3-line TLE sets (Name, Line 1, Line 2) directly from CelesTrak and preserve the original raw TLE file unmodified.
@@ -27,12 +27,12 @@ Acquire, validate, and classify current Two-Line Element (TLE) orbital data for 
 4. **Export Deliverables:** Generate `selected_satellites.tle` (60 lines) and `satellite_catalog.csv` (including orbital parameters, validation flags, `tle_line1`, `tle_line2`, `source_url`, and `downloaded_utc`).
 
 ## 4. Repository Structure
-- `Check_Epoch.py` *(or `Member_A_Current_TLE.ipynb`)*: Main script/notebook for TLE validation, classification, and CSV export.
+- `Check_Epoch.py` *(or `Member_A_Current_TLE.ipynb`)*: Main script/notebook for TLE validation, classification, and CSV export, json export.
 - `selected_satellites.tle`: Validated 3-line TLE dataset for the 20 selected satellites (60 lines total).
 - `satellite_catalog.csv`: Structured catalog of the 20 satellites with orbital elements, validation status, `tle_line1`, `tle_line2`, and provenance metadata.
 - `data/raw/`: Unmodified raw TLE source file(s) downloaded from CelesTrak.
 
 ## 5. How to Run (Reproducibility)
-Ensure `selected_satellites.tle` is in the same directory as the script, then run:
+Ensure `selected_satellites - Revised.tle` is in the same directory as the script, then run:
 ```bash
 python Check_Epoch.py

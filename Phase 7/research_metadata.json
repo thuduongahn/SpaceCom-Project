@@ -1,0 +1,126 @@
+{
+  "project": {
+    "name": "Satellite Communications — Project 1: Orbital Analysis & Pass Prediction",
+    "role": "Member A (TLE Validation, SGP4, Keplerian Comparison, Ground Tracks, Pass Prediction, Numerical Verification)",
+    "generated_utc": "2026-12-04 13:32:27 UTC"
+  },
+  "study_window": {
+    "prediction_start_utc": "2026-12-02 11:00:00 UTC",
+    "prediction_end_utc": "2026-12-09 11:00:00 UTC",
+    "duration_days": 7,
+    "ground_track_window_hours": 24,
+    "default_sampling_step_s": 60,
+    "pass_detection_scan_step_s": 10,
+    "sensitivity_check_steps_s": [
+      10,
+      5
+    ]
+  },
+  "ground_station": {
+    "name": "HCMIU Virtual Ground Station",
+    "lat_deg": 10.8775,
+    "lon_deg": 106.8016,
+    "alt_m": 35.0,
+    "elevation_mask_deg": 10.0
+  },
+  "physical_constants_and_frames": {
+    "earth_mu_km3_s2": 398600.4418,
+    "ellipsoid": "WGS84",
+    "inertial_frame": "GCRS",
+    "earth_fixed_frame": "ITRS (ECEF)",
+    "propagation_models": [
+      "SGP4 (Skyfield/sgp4)",
+      "Two-Body Analytical Keplerian (Newton-Raphson)"
+    ],
+    "kepler_solver_tolerance_rad": 1e-12,
+    "aos_los_refinement": "Bisection (tolerance <= 0.01 s)"
+  },
+  "satellite_catalog_summary": {
+    "total_satellites": 20,
+    "orbit_class_counts": {
+      "VLEO": 5,
+      "LEO": 5,
+      "MEO": 5,
+      "GEO": 5
+    },
+    "tle_epoch_min_utc": "2026-12-01 00:53:17 UTC",
+    "tle_epoch_max_utc": "2026-12-01 23:17:15 UTC",
+    "norad_ids": [
+      25544,
+      48274,
+      41914,
+      43798,
+      44538,
+      41335,
+      43013,
+      25994,
+      31598,
+      26958,
+      26407,
+      28190,
+      32393,
+      52984,
+      44793,
+      41836,
+      42695,
+      45985,
+      42942,
+      41552
+    ]
+  },
+  "verification_summary": {
+    "total_checks": 17,
+    "passed_checks": 17,
+    "failed_checks": 0,
+    "all_checks_passed": true,
+    "total_scheduled_passes_7d": 236,
+    "member_c_sync_status": "Schema & TLE/Epoch/Station/Units verified; ready for Doppler cross-check with Member C"
+  },
+  "environment": {
+    "python_version": "3.14.6",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "packages": {
+      "numpy": "2.5.4",
+      "pandas": "3.1.1",
+      "skyfield": "1.55",
+      "sgp4": "2.27"
+    }
+  },
+  "deliverables": {
+    "phase_2": [
+      "satellite_catalog.csv",
+      "tle_validation_report.csv"
+    ],
+    "phase_3": [
+      "orbital_core.py",
+      "sgp4_verification.csv"
+    ],
+    "phase_4": [
+      "keplerian.py",
+      "Keplerian_Comparison.ipynb",
+      "kepler_error_summary.csv",
+      "kepler_vs_sgp4_timeseries.csv.gz"
+    ],
+    "phase_5": [
+      "Ground_Tracks.ipynb",
+      "ground_tracks.csv.gz",
+      "ground_track_vleo.png",
+      "ground_track_leo.png",
+      "ground_track_meo.png",
+      "ground_track_geo.png"
+    ],
+    "phase_6": [
+      "Pass_prediction.ipynb",
+      "seven_day_pass_schedule.csv",
+      "satellite_visibility_summary.csv",
+      "pass_geometry_timeseries.csv.gz"
+    ],
+    "phase_7": [
+      "Numerical_Verification.ipynb",
+      "numerical_verification.csv",
+      "kepler_conservation_check.csv",
+      "sampling_sensitivity.csv",
+      "research_metadata.json"
+    ]
+  }
+}

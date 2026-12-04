@@ -1,0 +1,18 @@
+category,check_name,metric,measured_value,threshold,status,notes
+SGP4,TLE Checksum Validity,valid_satellites,20/20,20/20,PASS,Standard NORAD mod-10 checksum on Line 1 & Line 2
+SGP4,NORAD ID Consistency,matched_satellites,20/20,20/20,PASS,Catalog norad_id matches TLE Line 1 & Line 2
+SGP4,SGP4 Error Codes (7 days),nonzero_error_samples,0,0,PASS,"Evaluated over 201,620 satellite-timestamps"
+SGP4,NaN / Infinite Values Audit,invalid_values,0,0,PASS,"Checked GCRS, ECEF, Geodetic, and Topocentric outputs"
+SGP4,GCRS-to-ITRS Frame Norm Invariance,max_norm_diff_km,9.823e-11,< 1e-6 km,PASS,Rigid rotation preserves ||r_GCRS|| == ||r_ECEF||
+SGP4,Geodetic & Topocentric Units/Bounds,all_within_bounds,True,True,PASS,"WGS84 lat/lon/alt (deg, km) & altaz/range/range_rate"
+Keplerian,Initial State Match vs SGP4 (t=0),max_pos_vel_diff,7.58e-10 km / 1.20e-14 km/s,< 1e-6 km & < 1e-9 km/s,PASS,Exact osculating state recovery at t = 0
+Keplerian,Kepler Equation Solver Residual,max_residual_rad,8.882e-16,< 1e-11 rad,PASS,Vectorized Newton-Raphson across 7 days (20 sats)
+Keplerian,Specific Mechanical Energy Conservation,max_rel_drift,1.691e-15,< 1e-12,PASS,Constant eps = v^2/2 - mu/r over 7 days
+Keplerian,Specific Angular Momentum Conservation,max_rel_drift,7.961e-16,< 1e-12,PASS,Constant vector h = r x v over 7 days
+Pass Prediction,AOS & LOS 10 deg Threshold Accuracy,max_boundary_err_deg,0.00114 deg,< 0.01 deg,PASS,Checked all 226 complete passes with bisection refinement
+Pass Prediction,Duration & Max Elevation Consistency,max_dur_diff_s / min_max_el,0.010 s / 10.18 deg,< 0.02 s & >= 10 deg,PASS,"All max_elevation_time_utc fall within [AOS, LOS]"
+Pass Prediction,Sampling Sensitivity (10s vs 5s),pass_count_match & max_el_diff,4/4 classes / 0.67479 deg,All match & < 1.0 deg (raw grid),PASS,"Representative VLEO, LEO, MEO, GEO over 7 days (0.67 deg occurs on near-zenith 88.87 deg LEO pass)"
+Pass Prediction,GEO Continuous Visibility,continuous_geo_sats,5/5 (100%),5/5 (100%),PASS,All 5 GEO satellites continuously visible >= 10 deg
+Pass Prediction,Boundary-Clipped Passes Audit,clipped_passes_valid,5 clipped (valid=True),True,PASS,Clipped passes strictly touch study start/end UTC
+Pass Prediction,Unique Pass IDs,duplicate_pass_ids,0,0,PASS,Verified across all 236 scheduled passes
+Pass Prediction,Member C Handoff Schema Alignment,required_columns_present,True,True,PASS,"Consistent norad_id, pass_id, UTC timestamps, TLE epoch, and SI/km units"
